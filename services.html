@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About • MyWebsite</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header (same as index) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">My<span>Website</span></a>
+      <button id="hamburger" class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link active">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page container reveal">
+      <h1>About Us</h1>
+      <div class="about-grid">
+        <div class="about-card card">
+          <h3>Our Mission</h3>
+          <p>To build thoughtful digital products combining aesthetics, accessibility, and speed.</p>
+        </div>
+        <div class="about-card card">
+          <h3>Our Approach</h3>
+          <p>Design systems, component-driven UI, and motion that clarifies user flows.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year-about"></span> MyWebsite</div>
+      <div class="socials"><a href="contact.html">Contact</a></div>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Home • MyWebsite</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">My<span>Website</span></a>
+
+      <button id="hamburger" class="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-search">
+          <input id="global-search" type="search" placeholder="Search site..." aria-label="Search" />
+          <button id="search-btn" class="btn small">Search</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <h1 class="headline">Design that moves people.</h1>
+        <p class="subhead">Beautiful, responsive websites—crafted with detail, animation, and speed.</p>
+        <div class="hero-ctas">
+          <a href="services.html" class="btn">Get Started</a>
+          <a href="portfolio.html" class="btn ghost">View Portfolio</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="features container">
+      <article class="feature card reveal">
+        <div class="icon">⚡</div>
+        <h3>Fast & Optimized</h3>
+        <p>Lightweight markup and performance-first styles for instant load times.</p>
+        <a class="btn small" href="services.html">Learn</a>
+      </article>
+
+      <article class="feature card reveal">
+        <div class="icon">📱</div>
+        <h3>Responsive First</h3>
+        <p>Layouts that adapt cleanly from tiny phones to large displays.</p>
+        <a class="btn small" href="services.html">Learn</a>
+      </article>
+
+      <article class="feature card reveal">
+        <div class="icon">✨</div>
+        <h3>Motion & Interactions</h3>
+        <p>Subtle motion and micro-interactions that delight users.</p>
+        <a class="btn small" href="portfolio.html">See examples</a>
+      </article>
+    </section>
+
+    <section class="preview container reveal">
+      <h2>Selected Work</h2>
+      <div class="preview-grid">
+        <a class="project-card" href="portfolio.html">
+          <div class="proj-img" style="background-image:url('https://picsum.photos/seed/p1/600/400')"></div>
+          <h4>Creative Landing</h4>
+        </a>
+        <a class="project-card" href="portfolio.html">
+          <div class="proj-img" style="background-image:url('https://picsum.photos/seed/p2/600/400')"></div>
+          <h4>Shop UI</h4>
+        </a>
+        <a class="project-card" href="portfolio.html">
+          <div class="proj-img" style="background-image:url('https://picsum.photos/seed/p3/600/400')"></div>
+          <h4>Portfolio Microsite</h4>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> MyWebsite</div>
+      <div class="socials">Made with ❤️ • <a href="contact.html">Get in touch</a></div>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

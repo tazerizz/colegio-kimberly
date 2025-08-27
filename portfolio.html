@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio • MyWebsite</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">My<span>Website</span></a>
+      <button id="hamburger" class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page container reveal">
+      <h1>Portfolio</h1>
+
+      <div class="portfolio-tools">
+        <input id="proj-search" type="search" placeholder="Search projects..." />
+        <select id="proj-filter">
+          <option value="all">All</option>
+          <option value="web">Web</option>
+          <option value="ui">UI</option>
+          <option value="brand">Brand</option>
+        </select>
+      </div>
+
+      <div id="projects" class="grid portfolio-grid">
+        <!-- Data attributes used for filtering -->
+        <article class="proj card" data-type="web" data-title="Creative Landing">
+          <div class="thumb" style="background-image:url('https://picsum.photos/seed/port1/800/600')"></div>
+          <h4>Creative Landing</h4>
+          <p>Landing page with animated hero and components.</p>
+          <button class="btn small view-btn">View</button>
+        </article>
+
+        <article class="proj card" data-type="ui" data-title="Shop UI">
+          <div class="thumb" style="background-image:url('https://picsum.photos/seed/port2/800/600')"></div>
+          <h4>Shop UI</h4>
+          <p>Mobile-first eCommerce UI design.</p>
+          <button class="btn small view-btn">View</button>
+        </article>
+
+        <article class="proj card" data-type="brand" data-title="Brand Identity">
+          <div class="thumb" style="background-image:url('https://picsum.photos/seed/port3/800/600')"></div>
+          <h4>Brand Identity</h4>
+          <p>Logo and visual style guide for a startup.</p>
+          <button class="btn small view-btn">View</button>
+        </article>
+
+        <article class="proj card" data-type="web" data-title="Portfolio Microsite">
+          <div class="thumb" style="background-image:url('https://picsum.photos/seed/port4/800/600')"></div>
+          <h4>Portfolio Microsite</h4>
+          <p>Fast static site with beautiful typography.</p>
+          <button class="btn small view-btn">View</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal lightbox -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-inner">
+      <button id="modal-close" class="modal-close" aria-label="Close">✕</button>
+      <div id="modal-img" class="modal-img"></div>
+      <div id="modal-info" class="modal-info"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year-portfolio"></span> MyWebsite</div>
+      <div class="socials"><a href="contact.html">Hire us</a></div>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
